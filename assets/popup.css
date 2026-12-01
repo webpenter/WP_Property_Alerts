@@ -1,0 +1,21 @@
+.wpa-popup { position: fixed; right: 20px; bottom: 20px; width: 360px; max-width: calc(100vw - 24px); background: #fff; color: #222; border-radius: 10px; box-shadow: 0 10px 40px rgba(0,0,0,.25); z-index: 99999; padding: 20px; font-size: 14px; line-height: 1.45; }
+.wpa-popup[hidden] { display: none; }
+.wpa-popup.wpa-open { animation: wpa-in .25s ease-out; }
+@keyframes wpa-in { from { transform: translateY(20px); opacity: 0; } to { transform: none; opacity: 1; } }
+.wpa-close { position: absolute; top: 6px; right: 10px; background: none; border: 0; font-size: 26px; line-height: 1; cursor: pointer; color: #777; }
+.wpa-popup h4 { margin: 0 24px 6px 0; font-size: 18px; }
+.wpa-text { margin: 0 0 12px; color: #555; }
+.wpa-form input[type=text], .wpa-form input[type=email], .wpa-form input[type=tel] { width: 100%; box-sizing: border-box; margin: 0 0 8px; padding: 9px 11px; border: 1px solid #cfd6df; border-radius: 6px; font-size: 14px; }
+.wpa-hp { position: absolute !important; left: -9999px !important; opacity: 0; height: 0; width: 0; }
+.wpa-consent { display: flex; gap: 8px; align-items: flex-start; margin: 4px 0 10px; font-size: 12px; color: #555; }
+.wpa-consent input { margin-top: 2px; }
+.wpa-submit { width: 100%; padding: 10px; border: 0; border-radius: 6px; background: #25d366; color: #fff; font-weight: 600; font-size: 15px; cursor: pointer; }
+.wpa-submit:disabled { opacity: .6; cursor: default; }
+.wpa-msg { margin: 8px 0 0; min-height: 1em; font-size: 13px; }
+.wpa-msg.wpa-ok { color: #1b6b3a; }
+.wpa-msg.wpa-err { color: #a12622; }
+@media (max-width: 600px) { .wpa-popup { right: 0; left: 0; bottom: 0; width: auto; max-width: none; border-radius: 14px 14px 0 0; } }
+.wpa-saved { margin: 0 0 10px; padding: 7px 10px; background: #f3f6fa; border-radius: 6px; font-size: 12px; color: #444; }
+.wpa-pill { position: fixed; right: 20px; bottom: 20px; z-index: 99998; background: #25d366; color: #fff; border: 0; border-radius: 24px; padding: 10px 16px; font-size: 14px; font-weight: 600; cursor: pointer; box-shadow: 0 4px 14px rgba(0,0,0,.25); }
+.wpa-pill[hidden] { display: none; }
+@media (max-width: 600px) { .wpa-pill { right: 12px; bottom: 12px; } }
