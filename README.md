@@ -6,6 +6,16 @@ Built for the **Houzez** and **Homey** themes.
 
 > Built by [WebPenter](https://github.com/webpenter).
 
+## Demo
+
+![Preview: a visitor searches and subscribes to alerts from the popup](docs/preview.gif)
+
+**Full walkthrough (1 min 48 s):**
+
+https://github.com/user-attachments/assets/1cd535e6-5b60-4a78-bee1-c958f61882d0
+
+The demo runs on a Homey site: a visitor searches, gets no perfect match, and leaves their WhatsApp number or email in the "Not what you're looking for?" popup to be told when a matching property appears.
+
 ## What it sends
 
 | Alert | Theme | Who gets it |
